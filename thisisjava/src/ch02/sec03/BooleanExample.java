@@ -2,7 +2,7 @@ package ch02.sec03;
 
 public class BooleanExample {
 
-	public static void main(String[] args) {
+	public static void main(String[] args) {  //보울
 		boolean stop = true;
 		if(stop) {
 			System.out.println("중지합니다.");

@@ -2,7 +2,7 @@ package ch02.sec03;
 
 public class FloatDoubleExample {
 
-	public static void main(String[] args) {
+	public static void main(String[] args) {  //정밀도
 		//정밀도 확인
 		float var1 = 0.1234567890123456789f;
 		double var2 = 0.1234567890123456789;

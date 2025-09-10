@@ -2,8 +2,8 @@ package ch02.sec01;
 
 public class VariableExchangeExample {
 	
-	public static void main(String[] args) {
-		int x=3;
+	public static void main(String[] args) {  //변수 체인지
+		int x=3;   
 		int y=5;
 		System.out.println("x:"+x+", y"+y);
 		

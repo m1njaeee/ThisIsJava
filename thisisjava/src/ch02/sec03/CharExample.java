@@ -2,7 +2,7 @@ package ch02.sec03;
 
 public class CharExample {
 
-	public static void main(String[] args) {
+	public static void main(String[] args) {  //char 예시
 		char c1 = 'A';
 		char c2 = 65;
 		
