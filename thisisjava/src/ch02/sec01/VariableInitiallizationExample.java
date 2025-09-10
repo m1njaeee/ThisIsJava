@@ -11,6 +11,5 @@ public class VariableInitiallizationExample {
 		
 		//변수 result 값을 읽고 콘솔에 출력
 		System.out.println(result);
-		
 	}
 }

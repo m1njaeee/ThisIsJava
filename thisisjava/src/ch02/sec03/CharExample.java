@@ -13,7 +13,6 @@ public class CharExample {
 		System.out.println(c2);
 		System.out.println(c3);
 		System.out.println(c4);
-
 	}
 
 }
